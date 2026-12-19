@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Alifmuta
+- 👋 Hi, I’m @Alifmuta alias Alifeyo Alfred Mutambo
 - 👀 I’m interested in Software Dev
 - 🌱 I’m currently learning Web Dev, Python 
 - 💞️ I’m looking to collaborate on Software Dev
